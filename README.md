@@ -15,6 +15,7 @@ anika = {
 - **[trep-ai](https://github.com/anikaagra/trep-ai)**: an in-store agent that listens in, pulls your account, fixes your bill and texts you a recap. took visits from 30 min to 8. won the t-mobile intern hackathon 🏆
 - **trace** (iros 2026): robot vision that traces cables, even the messy tangled ones. ~60% → ~90%
 - **[myovia](https://github.com/anikaagra/myovia)**: deep learning for muscle ultrasound. analysis that used to take forever now takes seconds
+- **[tripwire](https://github.com/anikaagra/tripwire)**: a drop-in firewall for ai agents. sits between an agent and its tools and blocks actions planted by sketchy text it read. built at calhacks
 
 #### things i reach for
 
@@ -24,4 +25,4 @@ anika = {
 
 [linkedin](https://www.linkedin.com/in/anikaagraw/) · anika.agrawal@berkeley.edu
 
-<sub>if you made it this far, tripwire and treehacks are pinned below. go poke around.</sub>
+<sub>if you made it this far, my projects are pinned below. go poke around.</sub>
