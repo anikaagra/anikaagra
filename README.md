@@ -18,7 +18,7 @@ anika = {
 
 #### things i reach for
 
-`python` `pytorch` `typescript` `react native` `java` `c` `sql` `docker` `aws` (and `rust` / `go` when i'm feeling brave)
+`python` `pytorch` `typescript` `react native` `java` `c` `sql` `docker` `aws` `rust` `go` 
 
 #### say hi
 
