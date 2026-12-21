@@ -6,7 +6,7 @@ cs @ uc berkeley. i like building things that leave the notebook and talk to rea
 anika = {
     "now":        "untangling cables (literally) @ bair autolab",
     "last_summer": "ai eng intern @ t-mobile, shipped a voicebot tool that handles 115k+ calls/month",
-    "fuel":       "iced coffee, 47 open tabs (all important)",
+    "fuel":       "iced coffee, 47+ open tabs at all times",
 }
 ```
 
