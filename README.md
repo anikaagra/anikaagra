@@ -23,6 +23,6 @@ anika = {
 
 #### say hi
 
-[linkedin](https://www.linkedin.com/in/anikaagraw/) · anika.agrawal@berkeley.edu
+[website](https://anikaagra.github.io) · [linkedin](https://www.linkedin.com/in/anikaagraw/) · anika.agrawal@berkeley.edu
 
 <sub>if you made it this far, my projects are pinned below. go poke around.</sub>
